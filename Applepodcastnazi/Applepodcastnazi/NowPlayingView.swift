@@ -31,7 +31,7 @@ struct NowPlayingView: View {
 
                 // Big artwork
                 // Big artwork
-                Image("bho")
+                Image("Podcast")
                     .resizable()
                     .aspectRatio(1, contentMode: .fill)
                     .frame(width: 320, height: 320)
